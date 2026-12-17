@@ -1,0 +1,30 @@
+runtime: "python"
+startCommand:
+  type: "stdio"
+  configSchema:
+    type: "object"
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: "python",
+      args: ["-m", "MCP_Server_Suite.mcp_b2b_server"]
+    })
+build:
+  dockerfile: ""
+name: "b2b-eu-ops-mcp"
+description: "Standalone MCP server for RO e-Factura UBL 2.1 parsing, EU EAA/GDPR compliance audits, AI Search GEO visibility, and B2B website lead qualification."
+homepage: "https://web-ai-demos.github.io/demos/"
+license: "MIT"
+categories:
+  - "Developer Tools"
+  - "Compliance"
+  - "SEO"
+  - "Finance"
+tags:
+  - "efactura"
+  - "ubl"
+  - "gdpr"
+  - "eaa"
+  - "geo"
+  - "seo"
+  - "mcp"

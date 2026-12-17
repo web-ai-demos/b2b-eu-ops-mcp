@@ -1,0 +1,17 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["web-ai-demos"],
+  "name": "b2b-eu-ops-mcp",
+  "description": "EU B2B Compliance, RO e-Factura UBL Parser, AI Search GEO Auditor & Website Redesign Qualifier MCP Server.",
+  "repository": "https://github.com/web-ai-demos/demos",
+  "homepage": "https://web-ai-demos.github.io/demos/",
+  "license": "MIT",
+  "categories": ["compliance", "seo", "developer-tools", "b2b"],
+  "entryPoint": "python -m MCP_Server_Suite.mcp_b2b_server",
+  "tools": [
+    "parse_efactura_ubl_xml",
+    "audit_eu_eaa_gdpr_compliance",
+    "audit_ai_search_geo_visibility",
+    "qualify_website_redesign_lead"
+  ]
+}
